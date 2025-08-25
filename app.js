@@ -9,9 +9,9 @@ if(args.length === 0) {
 }
 
 const username = args[0]
-const url = `https://api.github.com/users/${username}/events`
+const url = `https://api.github.com/users/${username}/events`;
 
-async function getActivity() {
+(async function getActivity() {
     try {
         const response = await fetch(url, {
             headers : {
@@ -68,5 +68,5 @@ async function getActivity() {
         console.log("Failed to fetch activity:", err.message)
     }
 }
-
-getActivity()
+) ()
+// getActivity()
